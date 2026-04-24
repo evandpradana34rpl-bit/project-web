@@ -1,0 +1,100 @@
+h1 {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    font-size: 60px;
+}
+
+/* ================= HEADER ================= */
+header {
+    background: #009688;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ================= NAVBAR ================= */
+nav {
+    
+     display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 15px;
+    color: rgb(246, 242, 242);
+   
+    padding: 10px 10px;color: rgb(255, 255, 255);
+    
+     background: #009688;
+    
+}
+
+/* ================= CONTENT (GRID) ================= */
+.content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.box {
+    background: #009688;
+    border-radius: 20px;
+    overflow: hidden;
+    text-align: center;
+    color: white;
+    padding: 10px;
+}
+
+.box img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.box h3 {
+    margin: 10px 0;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+.contact-info {
+    margin-top: 10px;
+}
+.contact-info p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+/* ================= MEDIA QUERY ================= */
+
+/* HP */
+@media (max-width: 600px) {
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* TABLET */
+@media (min-width: 768px) {
+    .content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* DESKTOP */
+@media (min-width: 1024px) {
+    .content {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
